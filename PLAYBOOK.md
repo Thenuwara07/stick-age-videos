@@ -29,3 +29,33 @@ Voice model files: github.com/thewh1teagle/kokoro-onnx, release model-files-v1.0
 ## Sources used
 - 002: Natural History Museum (London) "Who were the Neanderthals?"; History.com on Neanderthal strength and 1-2% DNA; Discover Magazine on strength.
 - 003: Washington University in St. Louis (2017) and Smithsonian on Shanidar 1.
+
+## Upload (built-in browser, YouTube Studio)
+Channel: Ug Survives, @UgSurvives, id UCp_Yi80iuHDvPhncMOJCfaA. Always check this id is in the Studio address before uploading.
+1. Copy the render to `shorts/ug-survives-short-NN.mp4`, commit, push to branch `videos`, note the commit hash and file size.
+2. Open `https://studio.youtube.com/channel/UCp_Yi80iuHDvPhncMOJCfaA/videos/upload?d=ud`.
+3. In the page, fetch `https://raw.githubusercontent.com/Thenuwara07/stick-age-videos/<hash>/shorts/<file>`, check the size, wrap it in a File, put it in `ytcp-uploads-file-picker input[type=file]` with a DataTransfer and dispatch `change`.
+4. Title and description: focus the first and second `[contenteditable]` in `ytcp-uploads-dialog`, select all, type. End the description with a space so the hashtag menu closes. Read both back.
+5. Radio buttons by name: VIDEO_MADE_FOR_KIDS_NOT_MFK, then Show more, VIDEO_PAID_PRODUCT_PLACEMENT_NO, VIDEO_HAS_ALTERED_CONTENT_NO (true only while videos are plain cartoons with a generic voice). Category Education, language English.
+6. Next x3. Checks must say "No issues found".
+7. Visibility: click `#second-container-expand-button`, set date and time (studio shows Sri Lanka time), press Schedule. Never "Publish now".
+8. Slots in Sri Lanka time: A 21:30, B 03:30 (next calendar day).
+
+## Published and scheduled
+| No | Title | Goes public (Sri Lanka) |
+|---|---|---|
+| 01 | You wouldn't last 24 hours in the Stone Age | 31 Dec 2026, 00:2x |
+| 02 | You vs a Neanderthal: who wins? | 31 Dec 2026, 21:30 |
+| 03 | This man should have died 4 times (true story) | 1 Jan 2027, 03:30 |
+
+## Idea bank (check facts first)
+- The human who was only 1 metre tall (Homo floresiensis)
+- Your dog's ancestor could have eaten you (dog domestication)
+- You vs a Homo erectus: who runs further?
+- Ug invents fire and ruins everyone's sleep
+- The oldest murder mystery (Sima de los Huesos skull 17)
+- Germany's 300,000-year-old spears still work (Schoeningen)
+- A girl with two different human parents (Denny, Denisova)
+- Britain's first people walked across what is now sea (Doggerland)
+- Australia's first people had to cross open sea
+- Why the Ice Age would break you in one night

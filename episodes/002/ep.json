@@ -1,0 +1,14 @@
+{"title":"You vs a Neanderthal: who wins?","voice":"am_michael","speed":1.08,"lines":[
+{"say":"In a fight, this guy would probably destroy you.","cap":"In a fight|this guy would|probably|*destroy you","gap":0.12},
+{"say":"He's shorter than you. But he's built like a wrestler.","cap":"He's shorter|than you|but he's built|*like a wrestler","gap":0.12},
+{"say":"Even his brain was probably bigger than yours.","cap":"Even his brain|was probably|*bigger than yours","gap":0.15},
+{"say":"So why is he extinct, and you're not?","cap":"So why is he|*extinct|and you're not?","gap":0.2},
+{"say":"Around forty thousand years ago, his people vanished.","cap":"Around|*40,000 years ago|his people|vanished","gap":0.25},
+{"say":"But not completely. Because before that, our ancestors met them.","cap":"*But not completely|because before that|our ancestors|met them","gap":0.1},
+{"say":"And, well.","cap":"And... well","gap":0.65},
+{"say":"Today, most people with roots outside Africa are one to two percent Neanderthal.","cap":"Today|most people with|roots outside Africa|*are 1 to 2%|*Neanderthal","gap":0.2},
+{"say":"So look in the mirror. He didn't lose.","cap":"So look in|the mirror|he didn't lose","gap":0.18},
+{"say":"He moved in.","cap":"*He moved in","gap":0.2}],
+"tail":1.1,
+"music":[[0,3,"chase"],[3,4,"sneak"],[4,5,"dark"],[5,8,"warm"],[8,10,"sneak"]],
+"sfx":[[0,0,"hit",1],[0,1.55,"whoosh",1.2],[0,1.75,"boom",1.1],[1,0,"whoosh"],[1,0.35,"ding",0.8],[1,1.9,"hit",0.9],[1,2.1,"buzz",0.9],[2,0,"whoosh"],[2,0.6,"pop",1],[2,0.9,"pop",1],[2,1.6,"buzz",0.9],[3,0.5,"slide",1],[4,0,"wind",1.2],[4,2.2,"heart",1],[5,0,"shimmer",0.8],[5,1.2,"crackle",0.8],[6,0.05,"pop",1],[6,0.3,"pop",1],[6,0.55,"shimmer",1],[7,0,"whoosh"],[7,3.0,"ding",1],[8,0,"whoosh"],[8,1.2,"shimmer",0.7],[9,0.1,"boom",0.9]]}

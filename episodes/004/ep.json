@@ -1,0 +1,14 @@
+{"title":"Your dog's ancestor could have eaten you","voice":"am_michael","speed":1.08,"lines":[
+{"say":"Your dog's ancestor could have eaten you.","cap":"Your dog's|ancestor|*could have|*eaten you","gap":0.2},
+{"say":"So how did that, turn into this?","cap":"So how did|*that|turn into|*this?","gap":0.4},
+{"say":"Nobody knows for sure. But here's one popular idea.","cap":"Nobody knows|for sure|but here's one|popular idea","gap":0.15},
+{"say":"Wolves came sniffing for our leftovers. The scary ones got chased away.","cap":"Wolves came|sniffing for|*our leftovers|the scary ones|got chased away","gap":0.2},
+{"say":"The calm ones got dinner.","cap":"The calm ones|*got dinner","gap":0.35},
+{"say":"Repeat that for thousands of years, and the wolf becomes a very good boy.","cap":"Repeat that|for thousands|of years|and the wolf|becomes a|*very good boy","gap":0.35},
+{"say":"In Germany, fourteen thousand years ago, a puppy got very sick.","cap":"In Germany|*14,000 years ago|a puppy got|very sick","gap":0.2},
+{"say":"It couldn't hunt. It couldn't guard. People probably nursed it anyway. For weeks.","cap":"It couldn't hunt|it couldn't guard|people probably|*nursed it anyway|for weeks","gap":0.35},
+{"say":"So, did we tame the dog?","cap":"So did we|*tame the dog?","gap":0.3},
+{"say":"Or did the dog tame us?","cap":"Or did the dog|*tame us?","gap":0.2}],
+"tail":2.0,
+"music":[[0,2,"chase"],[2,4,"sneak"],[4,6,"warm"],[6,7,"dark"],[7,8,"warm"],[8,10,"sneak"]],
+"sfx":[[0,0,"roar",1.3],[0,1.5,"hit",1],[1,0,"whoosh"],[1,1.15,"pop",1.2],[1,1.3,"yip",1.1],[2,0,"whoosh"],[2,0.1,"crackle",0.8],[2,1.7,"ding",0.6],[3,0,"wind",0.8],[3,1.9,"roar",1],[3,2.6,"slide",1],[4,0,"whoosh"],[4,0.75,"pop",1.2],[4,1.0,"shimmer",0.7],[5,0.5,"pop",0.9],[5,1.1,"pop",0.9],[5,1.7,"pop",0.9],[5,2.3,"pop",0.9],[5,3.3,"bark",1.2],[6,0,"wind",1],[6,2.6,"heart",1],[7,0.05,"buzz",0.6],[7,1.05,"buzz",0.6],[7,2.2,"shimmer",0.7],[8,0,"whoosh"],[8,0.7,"bark",0.9],[9,0,"boom",0.8],[9,1.3,"bark",1.1],[9,1.9,"ding",0.7]]}

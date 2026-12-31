@@ -1,0 +1,266 @@
+{
+ "title": "You're 1 metre tall. Your neighbour is a dragon.",
+ "voice": "am_michael",
+ "speed": 1.08,
+ "lines": [
+  {
+   "say": "You are one metre tall. And that's your neighbour.",
+   "cap": "You are|*1 metre tall|and that's|*your neighbour",
+   "gap": 0.25
+  },
+  {
+   "say": "For one tiny human species in Indonesia, this was real life.",
+   "cap": "For one|*tiny human species|in Indonesia|this was|*real life",
+   "gap": 0.2
+  },
+  {
+   "say": "The storks were taller than you.",
+   "cap": "The storks|*were taller|than you",
+   "gap": 0.2
+  },
+  {
+   "say": "The rats were giant. Because, of course they were.",
+   "cap": "*The rats|*were giant|because of course|they were",
+   "gap": 0.2
+  },
+  {
+   "say": "But the elephant's cousin? It shrank. Just like you.",
+   "cap": "But the|elephant's cousin?|*it shrank|just like you",
+   "gap": 0.2
+  },
+  {
+   "say": "Probably because a small body needs a small lunch.",
+   "cap": "Probably because|a small body|needs|*a small lunch",
+   "gap": 0.2
+  },
+  {
+   "say": "Your brain? A third of ours. But you probably made stone tools.",
+   "cap": "Your brain?|*a third of ours|but you probably|made|*stone tools",
+   "gap": 0.2
+  },
+  {
+   "say": "Then, around fifty thousand years ago, they vanished. Nobody's sure why.",
+   "cap": "Then around|*50,000 years ago|they vanished|nobody's sure why",
+   "gap": 0.25
+  },
+  {
+   "say": "If you visited them, you'd be the tallest one there.",
+   "cap": "If you|visited them|you'd be|*the tallest|*one there",
+   "gap": 0.3
+  },
+  {
+   "say": "So the dragon sees you first.",
+   "cap": "So the dragon|*sees you first",
+   "gap": 0.2
+  }
+ ],
+ "tail": 1.9,
+ "music": [
+  [
+   0,
+   1,
+   "chase"
+  ],
+  [
+   1,
+   4,
+   "sneak"
+  ],
+  [
+   4,
+   7,
+   "warm"
+  ],
+  [
+   7,
+   8,
+   "dark"
+  ],
+  [
+   8,
+   9,
+   "warm"
+  ],
+  [
+   9,
+   10,
+   "chase"
+  ]
+ ],
+ "sfx": [
+  [
+   0,
+   0,
+   "boom",
+   1
+  ],
+  [
+   0,
+   1.5,
+   "roar",
+   1
+  ],
+  [
+   1,
+   0,
+   "whoosh"
+  ],
+  [
+   1,
+   0.6,
+   "ding",
+   0.7
+  ],
+  [
+   2,
+   0,
+   "whoosh"
+  ],
+  [
+   2,
+   0.7,
+   "slide",
+   1
+  ],
+  [
+   2,
+   1.3,
+   "hit",
+   0.8
+  ],
+  [
+   3,
+   0,
+   "whoosh"
+  ],
+  [
+   3,
+   0.3,
+   "squeak",
+   1.2
+  ],
+  [
+   3,
+   0.9,
+   "boom",
+   0.8
+  ],
+  [
+   3,
+   1.9,
+   "squeak",
+   1.1
+  ],
+  [
+   4,
+   0,
+   "whoosh"
+  ],
+  [
+   4,
+   1.3,
+   "slide",
+   1
+  ],
+  [
+   4,
+   1.8,
+   "pop",
+   1.2
+  ],
+  [
+   7,
+   0,
+   "wind",
+   1.2
+  ],
+  [
+   7,
+   1.9,
+   "heart",
+   1
+  ],
+  [
+   1,
+   1.6,
+   "shimmer",
+   0.6
+  ],
+  [
+   5,
+   0,
+   "pop",
+   0.8
+  ],
+  [
+   5,
+   1.75,
+   "pop",
+   1
+  ],
+  [
+   5,
+   2.1,
+   "pop",
+   1.2
+  ],
+  [
+   6,
+   0,
+   "whoosh"
+  ],
+  [
+   6,
+   0.6,
+   "pop",
+   1
+  ],
+  [
+   6,
+   2.6,
+   "hit",
+   0.9
+  ],
+  [
+   6,
+   3.1,
+   "hit",
+   0.9
+  ],
+  [
+   6,
+   3.6,
+   "ding",
+   0.9
+  ],
+  [
+   8,
+   0,
+   "whoosh"
+  ],
+  [
+   8,
+   1.4,
+   "shimmer",
+   0.7
+  ],
+  [
+   9,
+   0,
+   "heart",
+   1
+  ],
+  [
+   9,
+   0.7,
+   "boom",
+   0.9
+  ],
+  [
+   9,
+   0.85,
+   "roar",
+   1.3
+  ]
+ ]
+}

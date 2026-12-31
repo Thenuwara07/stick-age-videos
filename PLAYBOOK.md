@@ -30,6 +30,9 @@ Voice model files: github.com/thewh1teagle/kokoro-onnx, release model-files-v1.0
 - 002: Natural History Museum (London) "Who were the Neanderthals?"; History.com on Neanderthal strength and 1-2% DNA; Discover Magazine on strength.
 - 003: Washington University in St. Louis (2017) and Smithsonian on Shanidar 1.
 
+- 004: Leiden University (2018) on the Bonn-Oberkassel puppy; UCL (2026) on the oldest dogs; National Geographic on wolf self-domestication (one idea, not proven).
+- 005: Australian Museum and Natural History Museum (London) on Homo floresiensis; National Geographic on the giant stork and small Stegodon; Smithsonian's National Zoo on Komodo dragon size; PBS NOVA on island dwarfism.
+
 ## Upload (built-in browser, YouTube Studio)
 Channel: Ug Survives, @UgSurvives, id UCp_Yi80iuHDvPhncMOJCfaA. Always check this id is in the Studio address before uploading.
 1. Copy the render to `shorts/ug-survives-short-NN.mp4`, commit, push to branch `videos`, note the commit hash and file size.
@@ -47,10 +50,10 @@ Channel: Ug Survives, @UgSurvives, id UCp_Yi80iuHDvPhncMOJCfaA. Always check thi
 | 01 | You wouldn't last 24 hours in the Stone Age | 31 Dec 2026, 00:2x |
 | 02 | You vs a Neanderthal: who wins? | 31 Dec 2026, 21:30 |
 | 03 | This man should have died 4 times (true story) | 1 Jan 2027, 03:30 |
+| 04 | Your dog's ancestor could have eaten you | 1 Jan 2027, 21:30 |
+| 05 | You're 1 metre tall. Your neighbour is a dragon. | 2 Jan 2027, 03:30 |
 
 ## Idea bank (check facts first)
-- The human who was only 1 metre tall (Homo floresiensis)
-- Your dog's ancestor could have eaten you (dog domestication)
 - You vs a Homo erectus: who runs further?
 - Ug invents fire and ruins everyone's sleep
 - The oldest murder mystery (Sima de los Huesos skull 17)

@@ -41,7 +41,7 @@ Channel: Ug Survives, @UgSurvives, id UCp_Yi80iuHDvPhncMOJCfaA. Always check thi
 4. Title and description: focus the first and second `[contenteditable]` in `ytcp-uploads-dialog`, select all, type. End the description with a space so the hashtag menu closes. Read both back.
 5. Radio buttons by name: VIDEO_MADE_FOR_KIDS_NOT_MFK, then Show more, VIDEO_PAID_PRODUCT_PLACEMENT_NO, VIDEO_HAS_ALTERED_CONTENT_NO (true only while videos are plain cartoons with a generic voice). Category Education, language English.
 6. Next x3. Checks must say "No issues found".
-7. Visibility: click `#second-container-expand-button`, set date and time (studio shows Sri Lanka time), press Schedule. Never "Publish now".
+7. Visibility: click `#second-container-expand-button`, set date and time (studio shows Sri Lanka time), press Schedule. Never "Publish now". Typing the time does not stick: click the time box and pick the time from its list. If the browser drops out, look at the Shorts list first; a half-finished upload is there as a Draft (Edit draft), so never upload it twice.
 8. Slots in Sri Lanka time: A 21:30, B 03:30 (next calendar day).
 
 ## Published and scheduled

@@ -13,13 +13,20 @@
 - Weak: "How did early humans survive...", "What did ancient humans eat?" (0-2,000 views, dozens of near-identical channels).
 - Never copy another channel's title, script or drawings.
 
+### Learned from our own numbers
+- 02 "You vs a Neanderthal", first 2 hours: 187 views, 98% Shorts feed, 41% stayed to watch, 59% swiped away. Topic works, opening is too slow (the punch came at 1.7 s).
+- So: something big must already be happening at 0.0 s and land by 0.5 s (hit, fall, chase, roar). First spoken line 7 words or fewer. First caption is the shocking part, not a lead-in such as "In a fight". Goal: 60% or more stayed to watch.
+
 ## Facts
 - Check every claim against at least one museum, university or science source before writing.
 - Say "probably" or "scientists think" where the evidence is uncertain.
 
-## Audience: US, UK, CA, AU, DE, NL, CH
-- Slot A 16:00 UTC (17:00 Berlin, 16:00 London, 11:00 New York). Slot B 22:00 UTC (17:00 New York, 09:00 Sydney).
-- YouTube has no country targeting for normal uploads; language, topic and timing are what we control.
+## Audience: US, UK, Canada, Australia, Germany, Netherlands, Switzerland
+- YouTube has no country targeting for normal uploads. We steer with topic, language and timing.
+- Slot A 16:00 UTC = 21:30 Sri Lanka (17:00 Berlin/Amsterdam/Zurich, 16:00 London, 11:00 New York). Slot B 22:00 UTC = 03:30 Sri Lanka next day (17:00 New York, 14:00 Vancouver, 09:00 Sydney).
+- Every day: at least 1 of the 2 Shorts tells a story from one of the 7 countries. Rotate so each country appears about once a week, and name the place in the video or title.
+- Plain international English, short sentences, no Sri Lankan or other local references. Give sizes as feet and metres, for example "3 feet, about 1 metre".
+- Automatic dubbing is on (since 31 Dec 2026). YouTube then makes German, Dutch and other audio, subtitles and titles itself. Clear speech, short sentences and no puns that only work in English help it. Keep important meaning in the pictures too.
 
 ## Build
 `VOICE_DIR=<folder with k.onnx and v.bin> python3 engine/build.py episodes/NNN` renders `episodes/NNN/out.mp4`.
@@ -33,7 +40,15 @@ Voice model files: github.com/thewh1teagle/kokoro-onnx, release model-files-v1.0
 - 004: Leiden University (2018) on the Bonn-Oberkassel puppy; UCL (2026) on the oldest dogs; National Geographic on wolf self-domestication (one idea, not proven).
 - 005: Australian Museum and Natural History Museum (London) on Homo floresiensis; National Geographic on the giant stork and small Stegodon; Smithsonian's National Zoo on Komodo dragon size; PBS NOVA on island dwarfism.
 
-## Upload (built-in browser, YouTube Studio)
+## Upload with Buffer (default, no computer needed)
+Buffer organization "My organization" 6b369693ca0f47fe6497d714, YouTube channel "Ug Survives" 6b3697c9ff36e1dda25e0e7a. Free plan: at most 10 scheduled posts.
+1. Copy the render to `shorts/ug-survives-short-NN.mp4`, commit, push to branch `videos`, note the full commit hash.
+2. `upload_asset` with url `https://raw.githubusercontent.com/Thenuwara07/stick-age-videos/<hash>/shorts/<file>`. Wait for status "ready"; size must match, 1080x1920, about 25-35 s.
+3. `create_post`: schedulingType automatic, mode customScheduled, dueAt with +05:30 offset, text = description, assets [{video:{id}}], metadata.youtube {type short, title, categoryId "27", privacy public, madeForKids false, notifySubscribers true, isAiGenerated false (true only while videos are plain cartoons with a generic voice)}.
+4. `get_post` and read back title, text and time. Never use shareNow.
+Shorts scheduled in YouTube Studio itself (01-05) do not show as scheduled in Buffer: check the log below too.
+
+## Upload by hand (fallback: built-in browser, YouTube Studio)
 Channel: Ug Survives, @UgSurvives, id UCp_Yi80iuHDvPhncMOJCfaA. Always check this id is in the Studio address before uploading.
 1. Copy the render to `shorts/ug-survives-short-NN.mp4`, commit, push to branch `videos`, note the commit hash and file size.
 2. Open `https://studio.youtube.com/channel/UCp_Yi80iuHDvPhncMOJCfaA/videos/upload?d=ud`.
@@ -57,6 +72,12 @@ Channel: Ug Survives, @UgSurvives, id UCp_Yi80iuHDvPhncMOJCfaA. Always check thi
 - You vs a Homo erectus: who runs further?
 - Ug invents fire and ruins everyone's sleep
 - The oldest murder mystery (Sima de los Huesos skull 17)
+- UK: Cheddar Man, or 850,000-year-old footprints on a beach at Happisburgh
+- Netherlands: Krijn, the Neanderthal pulled out of the North Sea
+- Switzerland: Ice Age and lake-village finds; the Alps when they were covered in ice
+- USA: White Sands footprints: someone carried a child past giant animals
+- Canada: how people lived beside the last ice sheet (check the newest dates)
+- Australia: Lake Mungo, or giant wombat relatives people lived with
 - Germany's 300,000-year-old spears still work (Schoeningen)
 - A girl with two different human parents (Denny, Denisova)
 - Britain's first people walked across what is now sea (Doggerland)

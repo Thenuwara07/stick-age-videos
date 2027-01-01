@@ -70,7 +70,7 @@ Channel: Ug Survives, @UgSurvives, id UCp_Yi80iuHDvPhncMOJCfaA. Always check thi
 | 03 | This man should have died 4 times (true story) | 1 Jan 2027, 03:30 |
 | 04 | Your dog's ancestor could have eaten you | 1 Jan 2027, 21:30 |
 | 05 | You're 1 metre tall. Your neighbour is a dragon. | 2 Jan 2027, 03:30 |
-| 06 | The oldest murder case is still open | 2 Jan 2027, 21:30 |
+| 06 | This case has been open for 430,000 years | 2 Jan 2027, 21:30 |
 | 07 | Don't drop the toddler! (true story, USA) | 3 Jan 2027, 03:30 |
 
 Country stories so far: Germany 04 (part), USA 07. Next: UK, Canada, Australia, Netherlands, Switzerland.

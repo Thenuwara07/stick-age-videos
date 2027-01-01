@@ -1,0 +1,321 @@
+{
+"title": "Don't drop the toddler! (true story, USA)",
+"voice": "am_michael",
+"speed": 1.08,
+"lines": [
+{
+"say": "Do not drop the toddler!",
+"cap": "Do not drop|*the toddler!",
+"gap": 0.3
+},
+{
+"say": "Over ten thousand years ago, someone really did this. In New Mexico, USA.",
+"cap": "Over|*10,000 years ago|someone really|did this|*in New Mexico|*USA",
+"gap": 0.2
+},
+{
+"say": "Probably a young woman. Maybe a teenage boy. Rushing through slippery mud.",
+"cap": "Probably|a young woman|maybe a|teenage boy|rushing through|*slippery mud",
+"gap": 0.2
+},
+{
+"say": "The footprints are still there. Almost a mile of them.",
+"cap": "The footprints|*are still there|*almost a mile|of them",
+"gap": 0.2
+},
+{
+"say": "Sometimes, tiny footprints appear. Because toddlers are heavy.",
+"cap": "Sometimes|*tiny footprints|appear|because toddlers|*are heavy",
+"gap": 0.35
+},
+{
+"say": "Then a mammoth walked across the tracks. It did not care.",
+"cap": "Then a mammoth|walked across|the tracks|*it did not care",
+"gap": 0.25
+},
+{
+"say": "A giant sloth did. It probably stood up to sniff for humans.",
+"cap": "*A giant sloth did|it probably|stood up|to sniff|*for humans",
+"gap": 0.3
+},
+{
+"say": "Hours later, the same person walked back. Alone.",
+"cap": "Hours later|the same person|walked back|*alone",
+"gap": 0.3
+},
+{
+"say": "Where did the child go? Nobody knows.",
+"cap": "Where did|the child go?|*nobody knows",
+"gap": 0.25
+},
+{
+"say": "But parents still do this walk today.",
+"cap": "But parents|still do|*this walk today",
+"gap": 0.2
+}
+],
+"tail": 1.4,
+"music": [
+[
+0,
+1,
+"chase"
+],
+[
+1,
+3,
+"sneak"
+],
+[
+3,
+5,
+"warm"
+],
+[
+5,
+7,
+"dark"
+],
+[
+7,
+9,
+"warm"
+],
+[
+9,
+10,
+"chase"
+]
+],
+"sfx": [
+[
+0,
+0,
+"slide",
+1.5
+],
+[
+0,
+0.1,
+"hit",
+1
+],
+[
+0,
+0.75,
+"squeak",
+1
+],
+[
+0,
+1.1,
+"hit",
+0.9
+],
+[
+1,
+0,
+"whoosh"
+],
+[
+1,
+0.6,
+"ding",
+0.8
+],
+[
+1,
+3.3,
+"pop",
+1.2
+],
+[
+1,
+3.6,
+"shimmer",
+0.6
+],
+[
+2,
+0,
+"whoosh"
+],
+[
+2,
+0.5,
+"pop",
+0.8
+],
+[
+2,
+1.6,
+"pop",
+0.8
+],
+[
+2,
+2.6,
+"whoosh",
+1
+],
+[
+2,
+3.5,
+"slide",
+1.1
+],
+[
+3,
+0,
+"whoosh"
+],
+[
+3,
+0.7,
+"pop",
+0.8
+],
+[
+3,
+1.0,
+"pop",
+0.8
+],
+[
+3,
+1.3,
+"pop",
+0.8
+],
+[
+3,
+2.4,
+"ding",
+0.8
+],
+[
+4,
+0,
+"whoosh"
+],
+[
+4,
+0.5,
+"squeak",
+0.8
+],
+[
+4,
+0.9,
+"squeak",
+0.8
+],
+[
+4,
+2.1,
+"squeak",
+1.2
+],
+[
+4,
+2.5,
+"hit",
+0.6
+],
+[
+5,
+0,
+"boom",
+1
+],
+[
+5,
+0.75,
+"boom",
+1
+],
+[
+5,
+1.5,
+"boom",
+1
+],
+[
+5,
+2.4,
+"buzz",
+0.6
+],
+[
+6,
+0,
+"roar",
+0.9
+],
+[
+6,
+1.8,
+"whoosh",
+1.1
+],
+[
+6,
+2.3,
+"boom",
+0.9
+],
+[
+6,
+2.8,
+"squeak",
+0.8
+],
+[
+7,
+0,
+"wind",
+1
+],
+[
+7,
+2.4,
+"heart",
+1
+],
+[
+8,
+0,
+"wind",
+0.7
+],
+[
+8,
+1.4,
+"shimmer",
+0.6
+],
+[
+9,
+0,
+"whoosh"
+],
+[
+9,
+0.9,
+"slide",
+1.2
+],
+[
+9,
+1.3,
+"hit",
+0.9
+],
+[
+9,
+2.3,
+"squeak",
+1.3
+]
+]
+}

@@ -16,6 +16,7 @@
 ### Learned from our own numbers
 - 02 "You vs a Neanderthal", first 2 hours: 187 views, 98% Shorts feed, 41% stayed to watch, 59% swiped away. Topic works, opening is too slow (the punch came at 1.7 s).
 - So: something big must already be happening at 0.0 s and land by 0.5 s (hit, fall, chase, roar). First spoken line 7 words or fewer. First caption is the shocking part, not a lead-in such as "In a fight". Goal: 60% or more stayed to watch.
+- 1 Jan 2027, 22:50 (Buffer): 01 = 1 view, 02 = 152 views and 3 likes (Buffer number from 31 Dec, 23:28), 03 and 04 = 0, but both were last measured minutes after going public, so these are not real results yet. Buffer updates about once a day. No new lesson can be drawn; compare again when 03 to 05 have a full day of numbers.
 
 ## Facts
 - Check every claim against at least one museum, university or science source before writing.
@@ -39,6 +40,8 @@ Voice model files: github.com/thewh1teagle/kokoro-onnx, release model-files-v1.0
 
 - 004: Leiden University (2018) on the Bonn-Oberkassel puppy; UCL (2026) on the oldest dogs; National Geographic on wolf self-domestication (one idea, not proven).
 - 005: Australian Museum and Natural History Museum (London) on Homo floresiensis; National Geographic on the giant stork and small Stegodon; Smithsonian's National Zoo on Komodo dragon size; PBS NOVA on island dwarfism.
+- 006: Sala et al. 2015, PLOS ONE "Lethal Interpersonal Violence in the Middle Pleistocene" (skull 17); Binghamton University news release; NPR. Say "probably": it is the scientists' best explanation.
+- 007: Cornell University news (2020) and National Geographic on the White Sands trackway. The walker was a woman or possibly a young man; sources give over 10,000 to about 13,000 years. Where the child went is unknown.
 
 ## Upload with Buffer (default, no computer needed)
 Buffer organization "My organization" 6b369693ca0f47fe6497d714, YouTube channel "Ug Survives" 6b3697c9ff36e1dda25e0e7a. Free plan: at most 10 scheduled posts.
@@ -67,15 +70,17 @@ Channel: Ug Survives, @UgSurvives, id UCp_Yi80iuHDvPhncMOJCfaA. Always check thi
 | 03 | This man should have died 4 times (true story) | 1 Jan 2027, 03:30 |
 | 04 | Your dog's ancestor could have eaten you | 1 Jan 2027, 21:30 |
 | 05 | You're 1 metre tall. Your neighbour is a dragon. | 2 Jan 2027, 03:30 |
+| 06 | The oldest murder case is still open | 2 Jan 2027, 21:30 |
+| 07 | Don't drop the toddler! (true story, USA) | 3 Jan 2027, 03:30 |
+
+Country stories so far: Germany 04 (part), USA 07. Next: UK, Canada, Australia, Netherlands, Switzerland.
 
 ## Idea bank (check facts first)
 - You vs a Homo erectus: who runs further?
 - Ug invents fire and ruins everyone's sleep
-- The oldest murder mystery (Sima de los Huesos skull 17)
 - UK: Cheddar Man, or 850,000-year-old footprints on a beach at Happisburgh
 - Netherlands: Krijn, the Neanderthal pulled out of the North Sea
 - Switzerland: Ice Age and lake-village finds; the Alps when they were covered in ice
-- USA: White Sands footprints: someone carried a child past giant animals
 - Canada: how people lived beside the last ice sheet (check the newest dates)
 - Australia: Lake Mungo, or giant wombat relatives people lived with
 - Germany's 300,000-year-old spears still work (Schoeningen)

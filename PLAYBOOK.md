@@ -45,6 +45,7 @@ Voice model files: github.com/thewh1teagle/kokoro-onnx, release model-files-v1.0
 
 ## Upload with Buffer (default, no computer needed)
 Buffer organization "My organization" 6b369693ca0f47fe6497d714, YouTube channel "Ug Survives" 6b3697c9ff36e1dda25e0e7a. Free plan: at most 10 scheduled posts.
+Problem, 1 Jan 2027: create_post was refused with "Automatic publishing to YouTube is not available on the Free plan right now." Uploading the file works, scheduling does not. Waiting for the user's decision. Until it is solved, title and description for each video are in `episodes/NNN/youtube.txt`.
 1. Copy the render to `shorts/ug-survives-short-NN.mp4`, commit, push to branch `videos`, note the full commit hash.
 2. `upload_asset` with url `https://raw.githubusercontent.com/Thenuwara07/stick-age-videos/<hash>/shorts/<file>`. Wait for status "ready"; size must match, 1080x1920, about 25-35 s.
 3. `create_post`: schedulingType automatic, mode customScheduled, dueAt with +05:30 offset, text = description, assets [{video:{id}}], metadata.youtube {type short, title, categoryId "27", privacy public, madeForKids false, notifySubscribers true, isAiGenerated false (true only while videos are plain cartoons with a generic voice)}.
@@ -70,8 +71,8 @@ Channel: Ug Survives, @UgSurvives, id UCp_Yi80iuHDvPhncMOJCfaA. Always check thi
 | 03 | This man should have died 4 times (true story) | 1 Jan 2027, 03:30 |
 | 04 | Your dog's ancestor could have eaten you | 1 Jan 2027, 21:30 |
 | 05 | You're 1 metre tall. Your neighbour is a dragon. | 2 Jan 2027, 03:30 |
-| 06 | This case has been open for 430,000 years | 2 Jan 2027, 21:30 |
-| 07 | Don't drop the toddler! (true story, USA) | 3 Jan 2027, 03:30 |
+| 06 | This case has been open for 430,000 years | NOT SCHEDULED, Buffer refused (planned 2 Jan 2027, 21:30) |
+| 07 | Don't drop the toddler! (true story, USA) | NOT SCHEDULED, Buffer refused (planned 3 Jan 2027, 03:30) |
 
 Country stories so far: Germany 04 (part), USA 07. Next: UK, Canada, Australia, Netherlands, Switzerland.
 
